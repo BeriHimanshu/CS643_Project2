@@ -1,0 +1,8 @@
+.git
+data/
+*.log
+**/__pycache__/
+*.pyc
+models/*.txt
+*.pem
+.env
